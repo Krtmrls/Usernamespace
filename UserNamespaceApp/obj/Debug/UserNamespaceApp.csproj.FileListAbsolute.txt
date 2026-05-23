@@ -1,0 +1,10 @@
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\bin\Debug\UserNamespaceApp.exe.config
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\bin\Debug\UserNamespaceApp.exe
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\bin\Debug\UserNamespaceApp.pdb
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.csproj.AssemblyReference.cache
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.Form1.resources
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.Properties.Resources.resources
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.csproj.GenerateResource.cache
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.csproj.CoreCompileInputs.cache
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.exe
+C:\Users\moral\source\repos\UserNamespaceApp\UserNamespaceApp\obj\Debug\UserNamespaceApp.pdb
